@@ -1,47 +1,33 @@
-<script setup>
-import HelloWorld from './components/HelloWorld.vue'
-import TheWelcome from './components/TheWelcome.vue'
-</script>
 
 <template>
-  <header>
-    <img alt="Vue logo" class="logo" src="./assets/logo.svg" width="125" height="125" />
-
-    <div class="wrapper">
-      <HelloWorld msg="You did it!" />
-    </div>
-  </header>
-
-  <main>
-    <TheWelcome />
-  </main>
+  <RouterView />
 </template>
 
-<style scoped>
-header {
-  line-height: 1.5;
+<!-- <template>
+  <div>
+    <Topbar @toggleSidebar="toggleSidebar" />
+    <div class="d-flex">
+      <Sidebar :visible="sidebarVisible" />
+      <div id="content" :class="{ 'full-width': !sidebarVisible }" class="p-3 flex-grow-1">
+        <router-view />
+      </div>
+    </div>
+  </div>
+</template>
+
+<script lang="ts" setup>
+import { ref } from 'vue'
+import Sidebar from './components/Sidebar.vue'
+import Topbar from './components/Topbar.vue'
+
+const sidebarVisible = ref(true)
+function toggleSidebar() {
+  sidebarVisible.value = !sidebarVisible.value
 }
+</script>
 
-.logo {
-  display: block;
-  margin: 0 auto 2rem;
+<style>
+#content.full-width {
+  margin-left: 0 !important;
 }
-
-@media (min-width: 1024px) {
-  header {
-    display: flex;
-    place-items: center;
-    padding-right: calc(var(--section-gap) / 2);
-  }
-
-  .logo {
-    margin: 0 2rem 0 0;
-  }
-
-  header .wrapper {
-    display: flex;
-    place-items: flex-start;
-    flex-wrap: wrap;
-  }
-}
-</style>
+</style> -->
